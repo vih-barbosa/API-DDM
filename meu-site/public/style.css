@@ -1,0 +1,372 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: #102a43;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 18px;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* DESTAQUE */
+
+.hero {
+    background: #1d4e89;
+    color: white;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    line-height: 1.6;
+}
+
+/* CONTEÚDO GERAL */
+
+.conteudo {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.conteudo > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 5px;
+}
+
+/* CARDS */
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #1d4e89;
+}
+
+.card p {
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+/* PÁGINA DE PAÍSES */
+
+.conteudo-paises {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.conteudo-paises h2 {
+    margin-bottom: 12px;
+}
+
+.descricao {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.filtros {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.filtros input,
+.filtros select {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    font-size: 15px;
+}
+
+#status-paises {
+    margin: 15px 0;
+    color: #475569;
+}
+
+.grade-paises {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card-pais {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+    transition: transform 0.2s;
+}
+
+.card-pais:hover {
+    transform: translateY(-4px);
+}
+
+.bandeira {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.card-pais h3 {
+    color: #1d4e89;
+    margin-bottom: 14px;
+}
+
+.card-pais p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 7px;
+}
+
+/* CHAT */
+
+.chat-container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.chat-container h2 {
+    margin-bottom: 15px;
+    color: #1d4e89;
+}
+
+.mensagens {
+    min-height: 300px;
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 15px;
+    background: #f1f5f9;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.mensagens p {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+.bot {
+    background: #dbeafe;
+}
+
+.usuario {
+    background: #dcfce7;
+    text-align: right;
+    margin-left: 15%;
+}
+
+#chat-form {
+    display: flex;
+    gap: 10px;
+}
+
+#pergunta {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    background: #1d4e89;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #163b68;
+}
+
+.botao-secundario {
+    background: #64748b;
+    margin-top: 12px;
+}
+
+.aviso-chat {
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .filtros {
+        flex-direction: column;
+    }
+
+    #chat-form {
+        flex-direction: column;
+    }
+
+    .chat-container {
+        margin: 25px 12px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+/* BANDEIRAS */
+
+.imagem-bandeira {
+    width: 75px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* BOTÃO DE DETALHES */
+
+.botao-detalhes {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    background: #00000099;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-conteudo {
+    background: white;
+    width: 100%;
+    max-width: 750px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.fechar-modal {
+    position: sticky;
+    top: 0;
+    float: right;
+    padding: 10px 15px;
+    background: #102a43;
+}
+
+.detalhe-cabecalho {
+    margin: 20px 0;
+}
+
+.detalhe-cabecalho h2 {
+    color: #1d4e89;
+    margin-bottom: 10px;
+}
+
+.informacoes-pais {
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.informacoes-pais p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.mapa-pais {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+@media (max-width: 600px) {
+    .modal-conteudo {
+        padding: 18px;
+    }
+
+    .mapa-pais {
+        height: 250px;
+    }
+}

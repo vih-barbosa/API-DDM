@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Países𓂃 ོ☼𓂃 | Mundo Global · · ─ ·𖥸· ─ · ·</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>MUNDO GLOBAL· · ─ ·𖥸· ─ · ·</h1>
+    <nav>
+        <a href="pagina1.html">Países𓂃 ོ☼𓂃</a>
+        <a href="pagina2.html">Geopolítica𓂃 ོ☼𓂃</a>
+        <a href="pagina3.html">Assistente educativo𓂃 ོ☼𓂃</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h2>Conheça o mundo</h2>
+        <p>Explore países, culturas, capitais e características geográficas.</p>
+    </section>
+
+    <section class="conteudo-paises">
+        <h2>Explore os países do mundo 𖤐</h2>
+        <p class="descricao">
+            Pesquise um país ou filtre por continente.
+        </p>
+
+        <div class="filtros">
+            <input
+                type="search"
+                id="pesquisa-pais"
+                placeholder="Digite o nome de um país..."
+            >
+
+            <select id="filtro-regiao">
+                <option value="">Todos os continentes𖤐</option>
+            </select>
+        </div>
+
+        <p id="status-paises">Carregando países...</p>
+
+        <div id="lista-paises" class="grade-paises"></div>
+        <!-- Janela de detalhes do país -->
+<div id="modal-pais" class="modal">
+    <div class="modal-conteudo">
+        <button id="fechar-modal" class="fechar-modal">✕</button>
+
+        <div id="detalhes-pais">
+            <p>Carregando informações...</p>
+        </div>
+    </div>
+</div>
+    </section>
+</main>
+
+<footer>
+    <p>Projeto Mundo Global· · ─ ·𖥸· ─ · ·</p>
+    <p>Dados geográficos: countries.dev</p>
+</footer>
+
+</body>
+</html>
