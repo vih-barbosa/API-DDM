@@ -22,5 +22,8 @@
     "react-native-screens": "~4.30.1",
     "react-native-webview": "14.0.1"
   },
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
 }
