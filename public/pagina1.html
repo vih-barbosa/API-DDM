@@ -1,67 +1,169 @@
+<
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Países𓂃 ོ☼𓂃 | Mundo Global · · ─ ·𖥸· ─ · ·</title>
+
+    <title>Países | Mundo Global</title>
+
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-<header>
-    <h1>MUNDO GLOBAL· · ─ ·𖥸· ─ · ·</h1>
-    <nav>
-        <a href="pagina1.html">Países𓂃 ོ☼𓂃</a>
-        <a href="pagina2.html">Geopolítica𓂃 ོ☼𓂃</a>
-        <a href="pagina3.html">Assistente educativo𓂃 ོ☼𓂃</a>
-    </nav>
-</header>
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
 
-<main>
-    <section class="hero">
-        <h2>Conheça o mundo</h2>
-        <p>Explore países, culturas, capitais e características geográficas.</p>
-    </section>
-
-    <section class="conteudo-paises">
-        <h2>Explore os países do mundo 𖤐</h2>
-        <p class="descricao">
-            Pesquise um país ou filtre por continente.
-        </p>
-
-        <div class="filtros">
-            <input
-                type="search"
-                id="pesquisa-pais"
-                placeholder="Digite o nome de um país..."
-            >
-
-            <select id="filtro-regiao">
-                <option value="">Todos os continentes𖤐</option>
-            </select>
+        <div class="logo">
+            <span class="logo-simbolo">✧</span>
+            <h1>MUNDO GLOBAL</h1>
         </div>
 
-        <p id="status-paises">Carregando países...</p>
+        <nav class="navegacao">
+            <a href="pagina1.html" class="ativo">Países</a>
+            <a href="pagina2.html">Geopolítica</a>
+            <a href="pagina3.html">Assistente educativo</a>
+        </nav>
 
-        <div id="lista-paises" class="grade-paises"></div>
-        <!-- Janela de detalhes do país -->
-<div id="modal-pais" class="modal">
-    <div class="modal-conteudo">
-        <button id="fechar-modal" class="fechar-modal">✕</button>
+    </header>
 
-        <div id="detalhes-pais">
-            <p>Carregando informações...</p>
+    <main>
+
+        <!-- DESTAQUE PRINCIPAL -->
+        <section class="hero">
+
+            <div class="hero-conteudo">
+
+                <span class="etiqueta">✦ DESCUBRA O PLANETA</span>
+
+                <h2>O mundo é um livro.<br>
+                    <span>Explore cada página.</span>
+                </h2>
+
+                <p>
+                    Conheça diferentes países, culturas, povos,
+                    capitais e características geográficas.
+                    Uma viagem pelo conhecimento começa aqui.
+                </p>
+
+                <a href="#explorar" class="botao-explorar">
+                    Explorar países <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-decoracao">
+                <span class="globo">🌎</span>
+                <span class="estrela estrela-1">✧</span>
+                <span class="estrela estrela-2">✦</span>
+                <span class="estrela estrela-3">✧</span>
+            </div>
+
+        </section>
+
+        <!-- SEÇÃO DE PAÍSES -->
+        <section class="conteudo-paises" id="explorar">
+
+            <div class="titulo-secao">
+
+                <div>
+                    <span class="subtitulo">UM PLANETA, MUITAS HISTÓRIAS</span>
+                    <h2>Explore os países <span>𖤐</span></h2>
+                    <p>
+                        Descubra novos lugares e amplie seus conhecimentos
+                        sobre o mundo.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- FILTROS -->
+            <div class="area-pesquisa">
+
+                <div class="campo-pesquisa">
+                    <span>⌕</span>
+
+                    <input
+                        type="search"
+                        id="pesquisa-pais"
+                        placeholder="Qual país você deseja conhecer?"
+                    >
+                </div>
+
+                <div class="campo-filtro">
+                    <select id="filtro-regiao">
+                        <option value="">Todos os continentes</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="resultado-info">
+                <p id="status-paises">Carregando países...</p>
+                <span>✧ Conhecimento sem fronteiras</span>
+            </div>
+
+            <!-- LISTA DINÂMICA -->
+            <div id="lista-paises" class="grade-paises"></div>
+
+            <!-- MODAL DE DETALHES -->
+            <div id="modal-pais" class="modal">
+
+                <div class="modal-conteudo">
+
+                    <button
+                        id="fechar-modal"
+                        class="fechar-modal"
+                        aria-label="Fechar detalhes"
+                    >
+                        ✕
+                    </button>
+
+                    <div id="detalhes-pais">
+                        <p>Carregando informações...</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FRASE INSPIRADORA -->
+        <section class="frase-final">
+            <span>✧</span>
+            <p>
+                "Conhecer o mundo é descobrir que sempre existe
+                algo novo para aprender."
+            </p>
+            <span class="frase-assinatura">MUNDO GLOBAL</span>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div>
+            <h2>✧ MUNDO GLOBAL</h2>
+            <p>Conhecimento que conecta o mundo.</p>
         </div>
-    </div>
-</div>
-    </section>
-</main>
 
-<footer>
-    <p>Projeto Mundo Global· · ─ ·𖥸· ─ · ·</p>
-    <p>Dados geográficos: countries.dev</p>
-</footer>
+        <div class="rodape-direitos">
+            <p>Projeto educativo • 2026</p>
+            <p>Dados geográficos: countries.dev</p>
+        </div>
+
+    </footer>
 
 </body>
 </html>
+>
