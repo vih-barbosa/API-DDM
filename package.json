@@ -1,18 +1,15 @@
+
 {
-  "name": "meu-site",
+  "name": "mundo-global",
   "version": "1.0.0",
-  "description": "",
+  "private": true,
   "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
+    "dev": "node server.js",
     "android": "expo start --android",
-    "web": "expo start --web",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "web": "expo start --web"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
   "dependencies": {
     "@google/genai": "^3.6.1",
     "dotenv": "^18.0.10",
@@ -24,5 +21,6 @@
     "openai": "^7.68.0",
     "react-native-safe-area-context": "~5.11.1",
     "react-native-screens": "~4.30.1"
-  }
+  },
+  "type": "module"
 }
