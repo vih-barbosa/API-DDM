@@ -1,5 +1,17 @@
+
 {
-  "plugins": [
-    "expo-router"
-  ]
+  "expo": {
+    "name": "Mundo Global",
+    "slug": "mundo-global",
+    "version": "1.0.0",
+    "scheme": "mundoglobal",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.mundoglobal.app"
+    }
+  }
 }
