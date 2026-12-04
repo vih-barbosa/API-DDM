@@ -1,12 +1,16 @@
-<
+
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description" content="Explore países, culturas, capitais e curiosidades geográficas com o Mundo Global.">
+
     <title>Países | Mundo Global</title>
+
+    <link rel="icon" href="https://cdn.jsdelivr.net/npm/twemoji@14.0.2/assets/72x72/1f30e.png">
 
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -19,7 +23,6 @@
 
 <body>
 
-    <!-- CABEÇALHO -->
     <header class="cabecalho">
 
         <div class="logo">
@@ -37,14 +40,16 @@
 
     <main>
 
-        <!-- DESTAQUE PRINCIPAL -->
+        <!-- DESTAQUE -->
+
         <section class="hero">
 
             <div class="hero-conteudo">
 
                 <span class="etiqueta">✦ DESCUBRA O PLANETA</span>
 
-                <h2>O mundo é um livro.<br>
+                <h2>
+                    O mundo é um livro.<br>
                     <span>Explore cada página.</span>
                 </h2>
 
@@ -69,14 +74,17 @@
 
         </section>
 
-        <!-- SEÇÃO DE PAÍSES -->
+        <!-- PAÍSES -->
+
         <section class="conteudo-paises" id="explorar">
 
             <div class="titulo-secao">
 
                 <div>
                     <span class="subtitulo">UM PLANETA, MUITAS HISTÓRIAS</span>
+
                     <h2>Explore os países <span>𖤐</span></h2>
+
                     <p>
                         Descubra novos lugares e amplie seus conhecimentos
                         sobre o mundo.
@@ -85,7 +93,8 @@
 
             </div>
 
-            <!-- FILTROS -->
+            <!-- PESQUISA -->
+
             <div class="area-pesquisa">
 
                 <div class="campo-pesquisa">
@@ -95,61 +104,181 @@
                         type="search"
                         id="pesquisa-pais"
                         placeholder="Qual país você deseja conhecer?"
+                        aria-label="Pesquisar país ou capital"
                     >
                 </div>
 
                 <div class="campo-filtro">
-                    <select id="filtro-regiao">
+
+                    <select id="filtro-regiao" aria-label="Filtrar por continente">
                         <option value="">Todos os continentes</option>
                     </select>
+
                 </div>
+
+                <button id="limpar-filtros" type="button">
+                    Limpar
+                </button>
 
             </div>
 
             <div class="resultado-info">
-                <p id="status-paises">Carregando países...</p>
+
+                <p id="status-paises" aria-live="polite">
+                    Carregando países...
+                </p>
+
                 <span>✧ Conhecimento sem fronteiras</span>
+
             </div>
 
-            <!-- LISTA DINÂMICA -->
+            <!-- LISTA DE PAÍSES -->
+
             <div id="lista-paises" class="grade-paises"></div>
 
-            <!-- MODAL DE DETALHES -->
-            <div id="modal-pais" class="modal">
+        </section>
 
-                <div class="modal-conteudo">
+        <!-- FAVORITOS -->
 
-                    <button
-                        id="fechar-modal"
-                        class="fechar-modal"
-                        aria-label="Fechar detalhes"
-                    >
-                        ✕
-                    </button>
+        <section class="secao-extra" id="secao-favoritos">
 
-                    <div id="detalhes-pais">
-                        <p>Carregando informações...</p>
-                    </div>
+            <span class="subtitulo">SEUS LUGARES PREFERIDOS</span>
 
+            <h2>♡ Meus países favoritos</h2>
+
+            <p>Guarde os países que deseja conhecer melhor.</p>
+
+            <div id="lista-favoritos" class="grade-paises">
+
+                <p>Você ainda não adicionou favoritos.</p>
+
+            </div>
+
+        </section>
+
+        <!-- PAÍS ALEATÓRIO -->
+
+        <section class="secao-extra">
+
+            <span class="subtitulo">UMA DESCOBERTA SURPRESA</span>
+
+            <h2>✧ Descubra um país</h2>
+
+            <p>
+                Deixe o destino escolher seu próximo lugar de conhecimento.
+            </p>
+
+            <button id="pais-aleatorio" type="button">
+                Descobrir país aleatório
+            </button>
+
+            <div id="resultado-aleatorio"></div>
+
+        </section>
+
+        <!-- COMPARAÇÃO -->
+
+        <section class="secao-extra">
+
+            <span class="subtitulo">DOIS PAÍSES, DIFERENTES REALIDADES</span>
+
+            <h2>🌍 Compare países</h2>
+
+            <p>
+                Compare características geográficas e demográficas.
+            </p>
+
+            <div class="comparacao-selecao">
+
+                <select id="pais-1" aria-label="Primeiro país">
+                    <option value="">Escolha o primeiro país</option>
+                </select>
+
+                <select id="pais-2" aria-label="Segundo país">
+                    <option value="">Escolha o segundo país</option>
+                </select>
+
+                <button id="comparar-paises" type="button">
+                    Comparar países
+                </button>
+
+            </div>
+
+            <div id="resultado-comparacao"></div>
+
+        </section>
+
+        <!-- CURIOSIDADES -->
+
+        <section class="secao-extra">
+
+            <span class="subtitulo">APRENDA ALGO NOVO</span>
+
+            <h2>✦ Curiosidades geográficas</h2>
+
+            <p>
+                Conheça fatos interessantes sobre os países do mundo.
+            </p>
+
+            <div id="curiosidade-pais" aria-live="polite">
+
+                <p>Carregando curiosidade...</p>
+
+            </div>
+
+            <button id="nova-curiosidade" type="button">
+                Outra curiosidade
+            </button>
+
+        </section>
+
+        <!-- MODAL -->
+
+        <div
+            id="modal-pais"
+            class="modal"
+            aria-hidden="true"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="titulo-modal"
+        >
+
+            <div class="modal-conteudo">
+
+                <button
+                    id="fechar-modal"
+                    class="fechar-modal"
+                    aria-label="Fechar detalhes"
+                    type="button"
+                >
+                    ✕
+                </button>
+
+                <div id="detalhes-pais">
+                    <p>Carregando informações...</p>
                 </div>
 
             </div>
 
-        </section>
+        </div>
 
-        <!-- FRASE INSPIRADORA -->
+        <!-- FRASE FINAL -->
+
         <section class="frase-final">
+
             <span>✧</span>
+
             <p>
                 "Conhecer o mundo é descobrir que sempre existe
                 algo novo para aprender."
             </p>
+
             <span class="frase-assinatura">MUNDO GLOBAL</span>
+
         </section>
 
     </main>
 
-    <!-- RODAPÉ -->
     <footer class="rodape">
 
         <div>
@@ -166,4 +295,3 @@
 
 </body>
 </html>
->
